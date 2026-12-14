@@ -1,0 +1,13 @@
+.clasprc.json
+.clasp.json
+.env
+.env.*
+node_modules/
+client_secret.json
+android-app/.gradle/
+android-app/.kotlin/
+android-app/**/build/
+android-app/local.properties
+android-app/.idea/
+*.jks
+*.keystore
